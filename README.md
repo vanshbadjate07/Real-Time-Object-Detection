@@ -57,35 +57,6 @@ Open `http://127.0.0.1:5000` in your browser.
 - **Camera**: OpenCV with WebRTC streaming
 - **Responsive**: CSS Grid/Flexbox with media queries
 
-## 🚀 Deployment
-
-This app is ready for deployment on multiple platforms:
-
-### Heroku
-```bash
-# Install Heroku CLI, then:
-heroku create your-app-name
-git push heroku main
-```
-
-### Render
-```bash
-# Connect your GitHub repo to Render
-# render.yaml is already configured
-```
-
-### Railway
-```bash
-# Connect your GitHub repo to Railway
-# Procfile is already configured
-```
-
-### PythonAnywhere
-```bash
-# Upload files and set up WSGI configuration
-# Use gunicorn for production
-```
-
 ## 📋 Requirements
 
 - Python 3.11+
